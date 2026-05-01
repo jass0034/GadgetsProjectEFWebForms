@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="GadgetReportDataSet" targetNamespace="http://tempuri.org/GadgetReportDataSet.xsd" xmlns:mstns="http://tempuri.org/GadgetReportDataSet.xsd" xmlns="http://tempuri.org/GadgetReportDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Web.config" AppSettingsPropertyName="Gadgets" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="Gadgets (Web.config)" ParameterPrefix="@" PropertyReference="AppConfig.System.Configuration.ConfigurationManager.0.ConnectionStrings.Gadgets.ConnectionString" Provider="Microsoft.Data.SqlClient" />
+        </Connections>
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="GadgetReportDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="GadgetReportDataSet" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="GadgetReportDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="GadgetReportDataSet" msprop:Generator_RowEvHandlerName="GadgetReportDataSetRowChangeEventHandler" msprop:Generator_RowDeletedName="GadgetReportDataSetRowDeleted" msprop:Generator_RowDeletingName="GadgetReportDataSetRowDeleting" msprop:Generator_RowEvArgName="GadgetReportDataSetRowChangeEvent" msprop:Generator_TablePropName="_GadgetReportDataSet" msprop:Generator_RowChangedName="GadgetReportDataSetRowChanged" msprop:Generator_UserTableName="GadgetReportDataSet" msprop:Generator_RowChangingName="GadgetReportDataSetRowChanging" msprop:Generator_RowClassName="GadgetReportDataSetRow" msprop:Generator_TableClassName="GadgetReportDataSetDataTable" msprop:Generator_TableVarName="tableGadgetReportDataSet">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_UserColumnName="Id" msprop:Generator_ColumnVarNameInTable="columnId" type="xs:int" minOccurs="0" />
+              <xs:element name="Name" msprop:Generator_ColumnPropNameInTable="NameColumn" msprop:Generator_ColumnPropNameInRow="Name" msprop:Generator_UserColumnName="Name" msprop:Generator_ColumnVarNameInTable="columnName" type="xs:string" minOccurs="0" />
+              <xs:element name="CompanyName" msprop:Generator_ColumnPropNameInTable="CompanyNameColumn" msprop:Generator_ColumnPropNameInRow="CompanyName" msprop:Generator_UserColumnName="CompanyName" msprop:Generator_ColumnVarNameInTable="columnCompanyName" type="xs:string" minOccurs="0" />
+              <xs:element name="ModelName" msprop:Generator_ColumnPropNameInTable="ModelNameColumn" msprop:Generator_ColumnPropNameInRow="ModelName" msprop:Generator_UserColumnName="ModelName" msprop:Generator_ColumnVarNameInTable="columnModelName" type="xs:string" minOccurs="0" />
+              <xs:element name="BatteryType" msprop:Generator_ColumnPropNameInTable="BatteryTypeColumn" msprop:Generator_ColumnPropNameInRow="BatteryType" msprop:Generator_UserColumnName="BatteryType" msprop:Generator_ColumnVarNameInTable="columnBatteryType" type="xs:string" minOccurs="0" />
+              <xs:element name="OwnerType" msprop:Generator_ColumnPropNameInTable="OwnerTypeColumn" msprop:Generator_ColumnPropNameInRow="OwnerType" msprop:Generator_UserColumnName="OwnerType" msprop:Generator_ColumnVarNameInTable="columnOwnerType" type="xs:string" minOccurs="0" />
+              <xs:element name="Price" msprop:Generator_ColumnPropNameInTable="PriceColumn" msprop:Generator_ColumnPropNameInRow="Price" msprop:Generator_UserColumnName="Price" msprop:Generator_ColumnVarNameInTable="columnPrice" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ImeiNumber" msprop:Generator_ColumnPropNameInTable="ImeiNumberColumn" msprop:Generator_ColumnPropNameInRow="ImeiNumber" msprop:Generator_UserColumnName="ImeiNumber" msprop:Generator_ColumnVarNameInTable="columnImeiNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="ImeiNumber2" msprop:Generator_ColumnPropNameInTable="ImeiNumber2Column" msprop:Generator_ColumnPropNameInRow="ImeiNumber2" msprop:Generator_UserColumnName="ImeiNumber2" msprop:Generator_ColumnVarNameInTable="columnImeiNumber2" type="xs:string" minOccurs="0" />
+              <xs:element name="UnderWarranty" msprop:Generator_ColumnPropNameInTable="UnderWarrantyColumn" msprop:Generator_ColumnPropNameInRow="UnderWarranty" msprop:Generator_UserColumnName="UnderWarranty" msprop:Generator_ColumnVarNameInTable="columnUnderWarranty" type="xs:boolean" minOccurs="0" />
+              <xs:element name="AnyInsurance" msprop:Generator_ColumnPropNameInTable="AnyInsuranceColumn" msprop:Generator_ColumnPropNameInRow="AnyInsurance" msprop:Generator_UserColumnName="AnyInsurance" msprop:Generator_ColumnVarNameInTable="columnAnyInsurance" type="xs:boolean" minOccurs="0" />
+              <xs:element name="AccessoriesCsv" msprop:Generator_ColumnPropNameInTable="AccessoriesCsvColumn" msprop:Generator_ColumnPropNameInRow="AccessoriesCsv" msprop:Generator_UserColumnName="AccessoriesCsv" msprop:Generator_ColumnVarNameInTable="columnAccessoriesCsv" type="xs:string" minOccurs="0" />
+              <xs:element name="LikesCount" msprop:Generator_ColumnPropNameInTable="LikesCountColumn" msprop:Generator_ColumnPropNameInRow="LikesCount" msprop:Generator_UserColumnName="LikesCount" msprop:Generator_ColumnVarNameInTable="columnLikesCount" type="xs:string" minOccurs="0" />
+              <xs:element name="ModelNumber" msprop:Generator_ColumnPropNameInTable="ModelNumberColumn" msprop:Generator_ColumnPropNameInRow="ModelNumber" msprop:Generator_UserColumnName="ModelNumber" msprop:Generator_ColumnVarNameInTable="columnModelNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="ResalePrice" msprop:Generator_ColumnPropNameInTable="ResalePriceColumn" msprop:Generator_ColumnPropNameInRow="ResalePrice" msprop:Generator_UserColumnName="ResalePrice" msprop:Generator_ColumnVarNameInTable="columnResalePrice" type="xs:decimal" minOccurs="0" />
+              <xs:element name="WarrantyNotes" msprop:Generator_ColumnPropNameInTable="WarrantyNotesColumn" msprop:Generator_ColumnPropNameInRow="WarrantyNotes" msprop:Generator_UserColumnName="WarrantyNotes" msprop:Generator_ColumnVarNameInTable="columnWarrantyNotes" type="xs:string" minOccurs="0" />
+              <xs:element name="InsuranceNotes" msprop:Generator_ColumnPropNameInTable="InsuranceNotesColumn" msprop:Generator_ColumnPropNameInRow="InsuranceNotes" msprop:Generator_UserColumnName="InsuranceNotes" msprop:Generator_ColumnVarNameInTable="columnInsuranceNotes" type="xs:string" minOccurs="0" />
+              <xs:element name="AnyDamage" msprop:Generator_ColumnPropNameInTable="AnyDamageColumn" msprop:Generator_ColumnPropNameInRow="AnyDamage" msprop:Generator_UserColumnName="AnyDamage" msprop:Generator_ColumnVarNameInTable="columnAnyDamage" type="xs:boolean" minOccurs="0" />
+              <xs:element name="DamageNotes" msprop:Generator_ColumnPropNameInTable="DamageNotesColumn" msprop:Generator_ColumnPropNameInRow="DamageNotes" msprop:Generator_UserColumnName="DamageNotes" msprop:Generator_ColumnVarNameInTable="columnDamageNotes" type="xs:string" minOccurs="0" />
+              <xs:element name="BatteryPower" msprop:Generator_ColumnPropNameInTable="BatteryPowerColumn" msprop:Generator_ColumnPropNameInRow="BatteryPower" msprop:Generator_UserColumnName="BatteryPower" msprop:Generator_ColumnVarNameInTable="columnBatteryPower" type="xs:string" minOccurs="0" />
+              <xs:element name="DualSim" msprop:Generator_ColumnPropNameInTable="DualSimColumn" msprop:Generator_ColumnPropNameInRow="DualSim" msprop:Generator_UserColumnName="DualSim" msprop:Generator_ColumnVarNameInTable="columnDualSim" type="xs:boolean" minOccurs="0" />
+              <xs:element name="IsSold" msprop:Generator_ColumnPropNameInTable="IsSoldColumn" msprop:Generator_ColumnPropNameInRow="IsSolid" msprop:Generator_UserColumnName="IsSold" msprop:Generator_ColumnVarNameInTable="columnIsSold" type="xs:boolean" minOccurs="0" />
+              <xs:element name="Description" msprop:Generator_ColumnPropNameInTable="DescriptionColumn" msprop:Generator_ColumnPropNameInRow="Description" msprop:Generator_UserColumnName="Description" msprop:Generator_ColumnVarNameInTable="columnDescription" type="xs:string" minOccurs="0" />
+              <xs:element name="DislikesCount" msprop:Generator_ColumnPropNameInTable="DislikesCountColumn" msprop:Generator_ColumnPropNameInRow="DislikesCount" msprop:Generator_UserColumnName="DislikesCount" msprop:Generator_ColumnVarNameInTable="columnDislikesCount" type="xs:string" minOccurs="0" />
+              <xs:element name="FavoritesCount" msprop:Generator_ColumnPropNameInTable="FavoritesCountColumn" msprop:Generator_ColumnPropNameInRow="FavoritesCount" msprop:Generator_UserColumnName="FavoritesCount" msprop:Generator_ColumnVarNameInTable="columnFavoritesCount" type="xs:string" minOccurs="0" />
+              <xs:element name="Image1" msprop:Generator_UserColumnName="Image1" msprop:Generator_ColumnPropNameInTable="Image1Column" msprop:Generator_ColumnPropNameInRow="Image1" msprop:Generator_ColumnVarNameInTable="columnImage1" type="xs:base64Binary" minOccurs="0" />
+              <xs:element name="Image2" msprop:Generator_UserColumnName="Image2" msprop:Generator_ColumnPropNameInTable="Image2Column" msprop:Generator_ColumnPropNameInRow="Image2" msprop:Generator_ColumnVarNameInTable="columnImage2" type="xs:base64Binary" minOccurs="0" />
+              <xs:element name="Image3" msprop:Generator_UserColumnName="Image3" msprop:Generator_ColumnPropNameInTable="Image3Column" msprop:Generator_ColumnPropNameInRow="Image3" msprop:Generator_ColumnVarNameInTable="columnImage3" type="xs:base64Binary" minOccurs="0" />
+              <xs:element name="Image4" msprop:Generator_UserColumnName="Image4" msprop:Generator_ColumnPropNameInTable="Image4Column" msprop:Generator_ColumnPropNameInRow="Image4" msprop:Generator_ColumnVarNameInTable="columnImage4" type="xs:base64Binary" minOccurs="0" />
+              <xs:element name="Image5" msprop:Generator_UserColumnName="Image5" msprop:Generator_ColumnPropNameInTable="Image5Column" msprop:Generator_ColumnPropNameInRow="Image5" msprop:Generator_ColumnVarNameInTable="columnImage5" type="xs:base64Binary" minOccurs="0" />
+              <xs:element name="ImageMime" msprop:Generator_ColumnPropNameInRow="ImageMime" msprop:Generator_ColumnPropNameInTable="ImageMimeColumn" msprop:Generator_ColumnVarNameInTable="columnImageMime" msprop:Generator_UserColumnName="ImageMime" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
